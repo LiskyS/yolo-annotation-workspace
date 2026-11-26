@@ -1,0 +1,39 @@
+{
+  "version": "4.0.0-beta.2",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "tv",
+      "score": 0.3341858386993408,
+      "points": [
+        [
+          61.0,
+          -51.0
+        ],
+        [
+          985.0,
+          -51.0
+        ],
+        [
+          985.0,
+          620.0
+        ],
+        [
+          61.0,
+          620.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "Z_NAFP_C_WARN-_20230130060436_P_SOLA_LJ_RADI_L0_20230130060604_00015M_CBSM-_ZXGC_NCSW_V1A.PNG",
+  "imageData": null,
+  "imageHeight": 610,
+  "imageWidth": 1000
+}

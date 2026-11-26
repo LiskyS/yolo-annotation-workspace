@@ -1,0 +1,39 @@
+{
+  "version": "4.0.0-beta.2",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "chair",
+      "score": 0.36373335123062134,
+      "points": [
+        [
+          487.40816326530637,
+          258.5918367346938
+        ],
+        [
+          540.4081632653065,
+          258.5918367346938
+        ],
+        [
+          540.4081632653065,
+          438.59183673469363
+        ],
+        [
+          487.40816326530637,
+          438.59183673469363
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": null,
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "Z_NAFP_C_WARN-_20230106054523_P_SOLA_LJ_RADI_L0_20230106054610_00015M_CBSM-_ZXGC_NCSW_V1A.PNG",
+  "imageData": null,
+  "imageHeight": 610,
+  "imageWidth": 1000
+}
